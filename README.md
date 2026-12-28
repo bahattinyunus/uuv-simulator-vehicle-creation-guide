@@ -1,4 +1,8 @@
 # Teknofest'21 UUV Simülatör Kılavuzu
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 İTÜ AUV Takımı tarafından hazırlanmış uuv simülatör araç oluşturma kılavuzudur. 
 Bu sayfanın güncel haline [itu-auv.github.io/uuv-simulator-guide](https://itu-auv.github.io/uuv-simulator-guide/) adresinden ulaşabilirsiniz.
 
